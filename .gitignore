@@ -1,0 +1,6 @@
+# Keep GitHub repo ultra-clean: ONLY track index.html (full reader), README.md, and .gitignore.
+# Local backup folders (Dự kiến/, Bản Gốc Lần 1 (Ch 1-32)/, Word/, HTML packs...) stay safely on disk!
+/*
+!/index.html
+!/README.md
+!/.gitignore
