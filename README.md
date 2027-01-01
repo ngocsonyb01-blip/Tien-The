@@ -1,6 +1,6 @@
 # Tiên Thế
 
-Trình đọc online bản thảo tiểu thuyết tiên hiệp **Tiên Thế** (Giai đoạn 1: **500 / 500 chương**, ~**946.746 từ**).
+Trình đọc online bản thảo tiểu thuyết tiên hiệp **Tiên Thế** (**510 chương**, ~**966.085 từ** — Giai đoạn 1: `Ch 1–500` hoàn tất, Giai đoạn 2: `Ch 501–510` *Thanh Hư Giới, Nam Vực Khởi Hành*).
 
 ## Tính năng trình đọc (`index.html`)
 
